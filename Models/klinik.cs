@@ -18,7 +18,7 @@ buraya {
 
         [Required(ErrorMessage = "Çalışma saatleri zorunludur.")]
         [StringLength(50)]
-        [Display(Name = "Çalışma Saatleri")]// buragav
+        [Display(Name = "Çalışma Saatleri")]// bura ek gelir mi 
         public string CalismaSaatleri { get; set; } = string.Empty;
     }
 }
