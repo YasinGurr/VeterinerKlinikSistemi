@@ -3,7 +3,7 @@ using System.ComponentModel.DataAnnotations;
 namespace VeterinerKlinikSistemi.Models
 {
     public class Klinik
-    {
+buraya {
         public int Id { get; set; }
 
         [Required(ErrorMessage = "Klinik adı zorunludur.")]
@@ -18,7 +18,7 @@ namespace VeterinerKlinikSistemi.Models
 
         [Required(ErrorMessage = "Çalışma saatleri zorunludur.")]
         [StringLength(50)]
-        [Display(Name = "Çalışma Saatleri")]
+        [Display(Name = "Çalışma Saatleri")]// buragav
         public string CalismaSaatleri { get; set; } = string.Empty;
     }
 }
