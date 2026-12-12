@@ -11,7 +11,7 @@ buraya {
         [Display(Name = "Klinik Adı")]
         public string Ad { get; set; } = string.Empty;
 
-        [Required(ErrorMessage = "Adres bilgisi zorunludur.")]
+        [Required(ErrorMessage = "Adres bilgisi zorunludur.")]//..
         [StringLength(250)]
         [Display(Name = "Adres")]
         public string Adres { get; set; } = string.Empty;
